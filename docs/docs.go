@@ -27,8 +27,8 @@ var SwaggerInfo = &swag.Spec{
 	Description:      "Enter your bearer token in the format **Bearer &lt;token&gt;**",
 	InfoInstanceName: "swagger",
 	SwaggerTemplate:  docTemplate,
-	LeftDelim:        "{{",
-	RightDelim:       "}}",
+	//LeftDelim:        "{{",
+	//RightDelim:       "}}",
 }
 
 func init() {

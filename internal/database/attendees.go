@@ -66,6 +66,9 @@ func (m *AttendeeModel) GetAttendeesByEvent(eventId int) ([]*User, error) {
 
 		users = append(users, &user)
 	}
+	if err = rows.Err(); err != nil {
+		return nil, err
+	}
 	return users, nil
 }
 
@@ -101,6 +104,10 @@ func (m *AttendeeModel) GetEventsByAttendee(attendeeId int) ([]*Event, error) {
 			return nil, err
 		}
 		events = append(events, &event)
+	}
+
+	if err = rows.Err(); err != nil {
+		return nil, err
 	}
 
 	return events, nil
